@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "902072931182",
+    "project_id": "monitoreobuses-43036",
+    "storage_bucket": "monitoreobuses-43036.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:902072931182:android:3dc94b302fd6a58bbba77f",
+        "android_client_info": {
+          "package_name": "com.example.prueba_conductor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADEnUjlw-0xqfLZ5BiOlsUEQ3xf5YIzAk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

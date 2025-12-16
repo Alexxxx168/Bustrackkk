@@ -1,0 +1,59 @@
+name: prueba_conductor
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Para obtener GPS
+  geolocator: ^11.0.0 
+  # Para conectar con la Base de Datos
+  firebase_core: ^3.8.0
+  firebase_database: ^11.3.10
+
+  wakelock_plus: ^1.1.0  # Para que la pantalla no se apague
+  intl: ^0.18.1          # Para manejar formatos de fecha
+  flutter_background_service: ^5.0.0
+  flutter_local_notifications: ^17.0.0
+
+  # Iconos estilo iOS
+  cupertino_icons: ^1.0.8
+  firebase_auth: ^5.3.3
+
+  # Para recordar la sesión del bus
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  # Linter de código
+  flutter_lints: ^6.0.0
+
+  # --- AQUÍ AGREGAMOS LA HERRAMIENTA DE ICONOS ---
+  flutter_launcher_icons: ^0.13.1
+
+# Configuración de Flutter
+flutter:
+  uses-material-design: true
+
+  # --- AQUÍ REGISTRAMOS TU CARPETA DE IMÁGENES ---
+  # Esto permite usar logo_app.png dentro de tu código (Login, AppBar, etc.)
+  assets:
+    - assets/icon/
+
+# --- CONFIGURACIÓN PARA GENERAR EL ICONO DE LA APP ---
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  image_path: "assets/icon/logo_app.png"
+  min_sdk_android: 21 # Necesario para compatibilidad
+  # Fondo blanco para que el PIN rojo se vea bien en iconos redondos de Android
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/icon/logo_app.png"
