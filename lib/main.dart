@@ -11,8 +11,6 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 /// ============================================================================
 /// PROYECTO: SISTEMA DE RASTREO DE FLOTAS (CARAZO, NICARAGUA)
-/// ----------------------------------------------------------------------------
-/// @version   : 3.3 (Lógica Blindada: UI escribe inicio + Servicio lee memoria)
 /// ============================================================================
 
 const Color kColorRojo = Color.fromARGB(255, 198, 12, 37);
@@ -150,7 +148,7 @@ void onStart(ServiceInstance service) async {
         debugPrint(">>> ERROR CRÍTICO AL CERRAR VUELTA: $e");
       }
     }
-    // Detenemos el servicio definitivamente
+
     service.stopSelf();
   });
   service.on('startRuta').listen((event) {
